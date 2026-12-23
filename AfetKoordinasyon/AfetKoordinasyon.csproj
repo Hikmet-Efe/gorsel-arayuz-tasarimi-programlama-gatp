@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>AfetKoordinasyon</RootNamespace>
+    <AssemblyName>AfetKoordinasyon</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Hafta 11: SQLite veritabanı paketi (.Core olanı DEĞİL, tam paket) -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+  </ItemGroup>
+
+</Project>
