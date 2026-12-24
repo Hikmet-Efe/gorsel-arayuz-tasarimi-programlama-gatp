@@ -55,7 +55,7 @@ namespace AfetKoordinasyon
             // 
             // pnlUst
             // 
-            this.pnlUst.BackColor = Tema.AnaRenk;
+            this.pnlUst.BackColor = Color.FromArgb(24, 58, 97);
             this.pnlUst.Controls.Add(this.lblBaslik);
             this.pnlUst.Dock = DockStyle.Top;
             this.pnlUst.Location = new Point(0, 0);
@@ -95,7 +95,7 @@ namespace AfetKoordinasyon
             // 
             // pnlAlt
             // 
-            this.pnlAlt.BackColor = Tema.AcikZemin;
+            this.pnlAlt.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlAlt.Controls.Add(this.btnKapat);
             this.pnlAlt.Dock = DockStyle.Bottom;
             this.pnlAlt.Location = new Point(0, 430);

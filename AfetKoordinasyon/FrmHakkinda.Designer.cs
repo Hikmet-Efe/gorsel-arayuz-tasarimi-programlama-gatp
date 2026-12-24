@@ -61,7 +61,7 @@ namespace AfetKoordinasyon
             // 
             // pnlUst
             // 
-            this.pnlUst.BackColor = Tema.AnaRenk;
+            this.pnlUst.BackColor = Color.FromArgb(24, 58, 97);
             this.pnlUst.Controls.Add(this.lblBaslik);
             this.pnlUst.Dock = DockStyle.Top;
             this.pnlUst.Location = new Point(0, 0);
@@ -109,19 +109,19 @@ namespace AfetKoordinasyon
             this.lblDers.Name = "lblDers";
             this.lblDers.Size = new Size(528, 46);
             this.lblDers.TabIndex = 0;
-            this.lblDers.Text = Tema.DersAdi;
+            this.lblDers.Text = "Görsel Arayüz Tasarımı ve Programlama (YBS 3. Sınıf)";
 
             // 
             // lblSurum
             // 
             this.lblSurum.AutoSize = false;
             this.lblSurum.Dock = DockStyle.Top;
-            this.lblSurum.ForeColor = Tema.Ipucu;
+            this.lblSurum.ForeColor = Color.DimGray;
             this.lblSurum.Location = new Point(16, 62);
             this.lblSurum.Name = "lblSurum";
             this.lblSurum.Size = new Size(528, 28);
             this.lblSurum.TabIndex = 1;
-            this.lblSurum.Text = "Sürüm: " + Tema.Surum;
+            this.lblSurum.Text = "Sürüm: v1.3 (Hafta 1–13 Final Sürümü)";
 
             // 
             // lblGrupBaslik
@@ -146,14 +146,14 @@ namespace AfetKoordinasyon
             this.lblGrupUyeleri.Padding = new Padding(12, 4, 0, 4);
             this.lblGrupUyeleri.Size = new Size(528, 82);
             this.lblGrupUyeleri.TabIndex = 3;
-            this.lblGrupUyeleri.Text = Tema.GrupUyeleri;
+            this.lblGrupUyeleri.Text = "Hamdi Gökmen Solak\r\nAbdulbaki Bozbek\r\nHikmet Mete Efe";
 
             // 
             // lblVeritabaniYolu
             // 
             this.lblVeritabaniYolu.AutoSize = false;
             this.lblVeritabaniYolu.Dock = DockStyle.Fill;
-            this.lblVeritabaniYolu.ForeColor = Tema.Ipucu;
+            this.lblVeritabaniYolu.ForeColor = Color.DimGray;
             this.lblVeritabaniYolu.Location = new Point(16, 202);
             this.lblVeritabaniYolu.Name = "lblVeritabaniYolu";
             this.lblVeritabaniYolu.Padding = new Padding(0, 6, 0, 0);
@@ -164,7 +164,7 @@ namespace AfetKoordinasyon
             // 
             // pnlAlt
             // 
-            this.pnlAlt.BackColor = Tema.AcikZemin;
+            this.pnlAlt.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlAlt.Controls.Add(this.btnTamam);
             this.pnlAlt.Dock = DockStyle.Bottom;
             this.pnlAlt.Location = new Point(0, 330);

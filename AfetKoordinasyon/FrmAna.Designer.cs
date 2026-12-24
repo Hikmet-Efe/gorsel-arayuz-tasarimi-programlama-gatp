@@ -357,7 +357,7 @@ namespace AfetKoordinasyon
             // 
             // pnlBaslik
             // 
-            this.pnlBaslik.BackColor = Tema.AnaRenk;
+            this.pnlBaslik.BackColor = Color.FromArgb(24, 58, 97);
             this.pnlBaslik.Controls.Add(this.lblUygulamaAltBaslik);
             this.pnlBaslik.Controls.Add(this.lblUygulamaBaslik);
             this.pnlBaslik.Dock = DockStyle.Top;
@@ -432,7 +432,7 @@ namespace AfetKoordinasyon
             // 
             this.lblKartOlayBaslik.AutoSize = false;
             this.lblKartOlayBaslik.Dock = DockStyle.Top;
-            this.lblKartOlayBaslik.ForeColor = Tema.Ipucu;
+            this.lblKartOlayBaslik.ForeColor = Color.DimGray;
             this.lblKartOlayBaslik.Location = new Point(12, 8);
             this.lblKartOlayBaslik.Name = "lblKartOlayBaslik";
             this.lblKartOlayBaslik.Size = new Size(223, 22);
@@ -446,7 +446,7 @@ namespace AfetKoordinasyon
             this.lblAktifOlaySayisi.AutoSize = false;
             this.lblAktifOlaySayisi.Dock = DockStyle.Fill;
             this.lblAktifOlaySayisi.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblAktifOlaySayisi.ForeColor = Tema.Hata;
+            this.lblAktifOlaySayisi.ForeColor = Color.Firebrick;
             this.lblAktifOlaySayisi.Location = new Point(12, 30);
             this.lblAktifOlaySayisi.Name = "lblAktifOlaySayisi";
             this.lblAktifOlaySayisi.Size = new Size(223, 48);
@@ -474,7 +474,7 @@ namespace AfetKoordinasyon
             // 
             this.lblKartEkipBaslik.AutoSize = false;
             this.lblKartEkipBaslik.Dock = DockStyle.Top;
-            this.lblKartEkipBaslik.ForeColor = Tema.Ipucu;
+            this.lblKartEkipBaslik.ForeColor = Color.DimGray;
             this.lblKartEkipBaslik.Location = new Point(12, 8);
             this.lblKartEkipBaslik.Name = "lblKartEkipBaslik";
             this.lblKartEkipBaslik.Size = new Size(223, 22);
@@ -488,7 +488,7 @@ namespace AfetKoordinasyon
             this.lblMusaitEkipSayisi.AutoSize = false;
             this.lblMusaitEkipSayisi.Dock = DockStyle.Fill;
             this.lblMusaitEkipSayisi.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblMusaitEkipSayisi.ForeColor = Tema.Basari;
+            this.lblMusaitEkipSayisi.ForeColor = Color.DarkGreen;
             this.lblMusaitEkipSayisi.Location = new Point(12, 30);
             this.lblMusaitEkipSayisi.Name = "lblMusaitEkipSayisi";
             this.lblMusaitEkipSayisi.Size = new Size(223, 48);
@@ -516,7 +516,7 @@ namespace AfetKoordinasyon
             // 
             this.lblKartKaynakBaslik.AutoSize = false;
             this.lblKartKaynakBaslik.Dock = DockStyle.Top;
-            this.lblKartKaynakBaslik.ForeColor = Tema.Ipucu;
+            this.lblKartKaynakBaslik.ForeColor = Color.DimGray;
             this.lblKartKaynakBaslik.Location = new Point(12, 8);
             this.lblKartKaynakBaslik.Name = "lblKartKaynakBaslik";
             this.lblKartKaynakBaslik.Size = new Size(223, 22);
@@ -530,7 +530,7 @@ namespace AfetKoordinasyon
             this.lblKritikStokSayisi.AutoSize = false;
             this.lblKritikStokSayisi.Dock = DockStyle.Fill;
             this.lblKritikStokSayisi.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblKritikStokSayisi.ForeColor = Tema.Uyari;
+            this.lblKritikStokSayisi.ForeColor = Color.SaddleBrown;
             this.lblKritikStokSayisi.Location = new Point(12, 30);
             this.lblKritikStokSayisi.Name = "lblKritikStokSayisi";
             this.lblKritikStokSayisi.Size = new Size(223, 48);
@@ -558,7 +558,7 @@ namespace AfetKoordinasyon
             // 
             this.lblKartGorevBaslik.AutoSize = false;
             this.lblKartGorevBaslik.Dock = DockStyle.Top;
-            this.lblKartGorevBaslik.ForeColor = Tema.Ipucu;
+            this.lblKartGorevBaslik.ForeColor = Color.DimGray;
             this.lblKartGorevBaslik.Location = new Point(12, 8);
             this.lblKartGorevBaslik.Name = "lblKartGorevBaslik";
             this.lblKartGorevBaslik.Size = new Size(223, 22);
@@ -572,7 +572,7 @@ namespace AfetKoordinasyon
             this.lblAktifGorevSayisi.AutoSize = false;
             this.lblAktifGorevSayisi.Dock = DockStyle.Fill;
             this.lblAktifGorevSayisi.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblAktifGorevSayisi.ForeColor = Tema.AnaRenk;
+            this.lblAktifGorevSayisi.ForeColor = Color.FromArgb(24, 58, 97);
             this.lblAktifGorevSayisi.Location = new Point(12, 30);
             this.lblAktifGorevSayisi.Name = "lblAktifGorevSayisi";
             this.lblAktifGorevSayisi.Size = new Size(223, 48);
@@ -725,7 +725,7 @@ namespace AfetKoordinasyon
             // 
             this.dgvSonOlaylar.AllowUserToAddRows = false;
             this.dgvSonOlaylar.AllowUserToDeleteRows = false;
-            alternatingStyle.BackColor = Tema.AlternatifSatir;
+            alternatingStyle.BackColor = Color.FromArgb(248, 250, 252);
             this.dgvSonOlaylar.AlternatingRowsDefaultCellStyle = alternatingStyle;
             this.dgvSonOlaylar.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvSonOlaylar.BackgroundColor = Color.White;
@@ -764,7 +764,7 @@ namespace AfetKoordinasyon
             // 
             this.lblDashboardBilgi.AutoSize = false;
             this.lblDashboardBilgi.Dock = DockStyle.Fill;
-            this.lblDashboardBilgi.ForeColor = Tema.Ipucu;
+            this.lblDashboardBilgi.ForeColor = Color.DimGray;
             this.lblDashboardBilgi.Location = new Point(10, 26);
             this.lblDashboardBilgi.Name = "lblDashboardBilgi";
             this.lblDashboardBilgi.Size = new Size(326, 248);
@@ -775,7 +775,7 @@ namespace AfetKoordinasyon
             // 
             // btnPanelAc
             // 
-            this.btnPanelAc.BackColor = Tema.AnaRenk;
+            this.btnPanelAc.BackColor = Color.FromArgb(24, 58, 97);
             this.btnPanelAc.Dock = DockStyle.Bottom;
             this.btnPanelAc.FlatStyle = FlatStyle.Flat;
             this.btnPanelAc.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point);
@@ -794,7 +794,7 @@ namespace AfetKoordinasyon
             // Dock sırası: önce Fill, sonra alttan üste Top kontroller (en son eklenen en üstte görünür)
             // 
             this.pnlIcerik.AutoScroll = true;
-            this.pnlIcerik.BackColor = Tema.AcikZemin;
+            this.pnlIcerik.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlIcerik.Controls.Add(this.tlpAltBolum);
             this.pnlIcerik.Controls.Add(this.grpHizliErisim);
             this.pnlIcerik.Controls.Add(this.tlpOzetKartlar);
@@ -812,7 +812,7 @@ namespace AfetKoordinasyon
             // 
             this.AutoScaleDimensions = new SizeF(7F, 17F);
             this.AutoScaleMode = AutoScaleMode.Font;
-            this.BackColor = Tema.AcikZemin;
+            this.BackColor = Color.FromArgb(245, 247, 250);
             this.ClientSize = new Size(1060, 680);
             this.Controls.Add(this.pnlIcerik);
             this.Controls.Add(this.stsDurum);

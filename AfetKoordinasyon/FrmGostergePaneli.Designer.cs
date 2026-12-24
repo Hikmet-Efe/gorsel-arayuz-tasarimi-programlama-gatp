@@ -146,7 +146,7 @@ namespace AfetKoordinasyon
             this.lblToplamOlayBaslik.AutoSize = false;
             this.lblToplamOlayBaslik.Dock = DockStyle.Top;
             this.lblToplamOlayBaslik.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-            this.lblToplamOlayBaslik.ForeColor = Tema.Ipucu;
+            this.lblToplamOlayBaslik.ForeColor = Color.DimGray;
             this.lblToplamOlayBaslik.Location = new Point(12, 6);
             this.lblToplamOlayBaslik.Name = "lblToplamOlayBaslik";
             this.lblToplamOlayBaslik.Size = new Size(247, 36);
@@ -160,7 +160,7 @@ namespace AfetKoordinasyon
             this.lblToplamOlayDeger.AutoSize = false;
             this.lblToplamOlayDeger.Dock = DockStyle.Fill;
             this.lblToplamOlayDeger.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblToplamOlayDeger.ForeColor = Tema.AnaRenk;
+            this.lblToplamOlayDeger.ForeColor = Color.FromArgb(24, 58, 97);
             this.lblToplamOlayDeger.Location = new Point(12, 42);
             this.lblToplamOlayDeger.Name = "lblToplamOlayDeger";
             this.lblToplamOlayDeger.Size = new Size(247, 58);
@@ -190,7 +190,7 @@ namespace AfetKoordinasyon
             this.lblBuAyBaslik.AutoSize = false;
             this.lblBuAyBaslik.Dock = DockStyle.Top;
             this.lblBuAyBaslik.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-            this.lblBuAyBaslik.ForeColor = Tema.Ipucu;
+            this.lblBuAyBaslik.ForeColor = Color.DimGray;
             this.lblBuAyBaslik.Location = new Point(12, 6);
             this.lblBuAyBaslik.Name = "lblBuAyBaslik";
             this.lblBuAyBaslik.Size = new Size(245, 36);
@@ -204,7 +204,7 @@ namespace AfetKoordinasyon
             this.lblBuAyDeger.AutoSize = false;
             this.lblBuAyDeger.Dock = DockStyle.Fill;
             this.lblBuAyDeger.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblBuAyDeger.ForeColor = Tema.Hata;
+            this.lblBuAyDeger.ForeColor = Color.Firebrick;
             this.lblBuAyDeger.Location = new Point(12, 42);
             this.lblBuAyDeger.Name = "lblBuAyDeger";
             this.lblBuAyDeger.Size = new Size(245, 58);
@@ -234,7 +234,7 @@ namespace AfetKoordinasyon
             this.lblEnSikTurBaslik.AutoSize = false;
             this.lblEnSikTurBaslik.Dock = DockStyle.Top;
             this.lblEnSikTurBaslik.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-            this.lblEnSikTurBaslik.ForeColor = Tema.Ipucu;
+            this.lblEnSikTurBaslik.ForeColor = Color.DimGray;
             this.lblEnSikTurBaslik.Location = new Point(12, 6);
             this.lblEnSikTurBaslik.Name = "lblEnSikTurBaslik";
             this.lblEnSikTurBaslik.Size = new Size(245, 36);
@@ -248,7 +248,7 @@ namespace AfetKoordinasyon
             this.lblEnSikTurDeger.AutoSize = false;
             this.lblEnSikTurDeger.Dock = DockStyle.Fill;
             this.lblEnSikTurDeger.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblEnSikTurDeger.ForeColor = Tema.AnaRenk;
+            this.lblEnSikTurDeger.ForeColor = Color.FromArgb(24, 58, 97);
             this.lblEnSikTurDeger.Location = new Point(12, 42);
             this.lblEnSikTurDeger.Name = "lblEnSikTurDeger";
             this.lblEnSikTurDeger.Size = new Size(245, 58);
@@ -278,7 +278,7 @@ namespace AfetKoordinasyon
             this.lblKritikStokBaslik.AutoSize = false;
             this.lblKritikStokBaslik.Dock = DockStyle.Top;
             this.lblKritikStokBaslik.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
-            this.lblKritikStokBaslik.ForeColor = Tema.Ipucu;
+            this.lblKritikStokBaslik.ForeColor = Color.DimGray;
             this.lblKritikStokBaslik.Location = new Point(12, 6);
             this.lblKritikStokBaslik.Name = "lblKritikStokBaslik";
             this.lblKritikStokBaslik.Size = new Size(247, 36);
@@ -292,7 +292,7 @@ namespace AfetKoordinasyon
             this.lblKritikStokDeger.AutoSize = false;
             this.lblKritikStokDeger.Dock = DockStyle.Fill;
             this.lblKritikStokDeger.Font = new Font("Segoe UI", 22F, FontStyle.Bold, GraphicsUnit.Point);
-            this.lblKritikStokDeger.ForeColor = Tema.Uyari;
+            this.lblKritikStokDeger.ForeColor = Color.SaddleBrown;
             this.lblKritikStokDeger.Location = new Point(12, 42);
             this.lblKritikStokDeger.Name = "lblKritikStokDeger";
             this.lblKritikStokDeger.Size = new Size(247, 58);
@@ -337,19 +337,19 @@ namespace AfetKoordinasyon
             this.chartTur.Legends.Add(lgTur);
             srTur.ChartArea = "ChartArea1";
             srTur.ChartType = SeriesChartType.Column;
-            srTur.Color = Tema.AnaRenk;
+            srTur.Color = Color.FromArgb(24, 58, 97);
             srTur.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             srTur.IsValueShownAsLabel = true;
             srTur.Legend = "Legend1";
             srTur.Name = "Olay";
             this.chartTur.Series.Add(srTur);
             ttlTur.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            ttlTur.ForeColor = Tema.AnaRenk;
+            ttlTur.ForeColor = Color.FromArgb(24, 58, 97);
             ttlTur.Name = "Title1";
             ttlTur.Text = "Afet türlerine göre olay sayısı";
             this.chartTur.Titles.Add(ttlTur);
             this.chartTur.BackColor = Color.White;
-            this.chartTur.BorderlineColor = Tema.Kenarlik;
+            this.chartTur.BorderlineColor = Color.FromArgb(210, 218, 226);
             this.chartTur.BorderlineDashStyle = ChartDashStyle.Solid;
             this.chartTur.BorderlineWidth = 1;
             this.chartTur.Dock = DockStyle.Fill;
@@ -378,7 +378,7 @@ namespace AfetKoordinasyon
             srAy.BorderWidth = 3;
             srAy.ChartArea = "ChartArea1";
             srAy.ChartType = SeriesChartType.Line;
-            srAy.Color = Tema.AnaRenk;
+            srAy.Color = Color.FromArgb(24, 58, 97);
             srAy.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             srAy.IsValueShownAsLabel = true;
             srAy.Legend = "Legend1";
@@ -387,12 +387,12 @@ namespace AfetKoordinasyon
             srAy.Name = "Aylık Olay";
             this.chartAy.Series.Add(srAy);
             ttlAy.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            ttlAy.ForeColor = Tema.AnaRenk;
+            ttlAy.ForeColor = Color.FromArgb(24, 58, 97);
             ttlAy.Name = "Title1";
             ttlAy.Text = "Aylara göre afet olayı eğilimi";
             this.chartAy.Titles.Add(ttlAy);
             this.chartAy.BackColor = Color.White;
-            this.chartAy.BorderlineColor = Tema.Kenarlik;
+            this.chartAy.BorderlineColor = Color.FromArgb(210, 218, 226);
             this.chartAy.BorderlineDashStyle = ChartDashStyle.Solid;
             this.chartAy.BorderlineWidth = 1;
             this.chartAy.Dock = DockStyle.Fill;
@@ -425,12 +425,12 @@ namespace AfetKoordinasyon
             srDurum.Name = "Durum";
             this.chartDurum.Series.Add(srDurum);
             ttlDurum.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            ttlDurum.ForeColor = Tema.AnaRenk;
+            ttlDurum.ForeColor = Color.FromArgb(24, 58, 97);
             ttlDurum.Name = "Title1";
             ttlDurum.Text = "Olayların durumlara göre payı";
             this.chartDurum.Titles.Add(ttlDurum);
             this.chartDurum.BackColor = Color.White;
-            this.chartDurum.BorderlineColor = Tema.Kenarlik;
+            this.chartDurum.BorderlineColor = Color.FromArgb(210, 218, 226);
             this.chartDurum.BorderlineDashStyle = ChartDashStyle.Solid;
             this.chartDurum.BorderlineWidth = 1;
             this.chartDurum.Dock = DockStyle.Fill;
@@ -458,19 +458,19 @@ namespace AfetKoordinasyon
             this.chartStokKategori.Legends.Add(lgStok);
             srStok.ChartArea = "ChartArea1";
             srStok.ChartType = SeriesChartType.Bar;
-            srStok.Color = Tema.AnaRenk;
+            srStok.Color = Color.FromArgb(24, 58, 97);
             srStok.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             srStok.IsValueShownAsLabel = true;
             srStok.Legend = "Legend1";
             srStok.Name = "Stok Değeri";
             this.chartStokKategori.Series.Add(srStok);
             ttlStok.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            ttlStok.ForeColor = Tema.AnaRenk;
+            ttlStok.ForeColor = Color.FromArgb(24, 58, 97);
             ttlStok.Name = "Title1";
             ttlStok.Text = "Kategorilere göre toplam stok değeri (bin TL)";
             this.chartStokKategori.Titles.Add(ttlStok);
             this.chartStokKategori.BackColor = Color.White;
-            this.chartStokKategori.BorderlineColor = Tema.Kenarlik;
+            this.chartStokKategori.BorderlineColor = Color.FromArgb(210, 218, 226);
             this.chartStokKategori.BorderlineDashStyle = ChartDashStyle.Solid;
             this.chartStokKategori.BorderlineWidth = 1;
             this.chartStokKategori.Dock = DockStyle.Fill;
@@ -498,7 +498,7 @@ namespace AfetKoordinasyon
             // 
             this.lblPanelDurum.AutoSize = false;
             this.lblPanelDurum.Dock = DockStyle.Fill;
-            this.lblPanelDurum.ForeColor = Tema.Ipucu;
+            this.lblPanelDurum.ForeColor = Color.DimGray;
             this.lblPanelDurum.Location = new Point(0, 0);
             this.lblPanelDurum.Name = "lblPanelDurum";
             this.lblPanelDurum.Size = new Size(904, 48);
@@ -547,7 +547,7 @@ namespace AfetKoordinasyon
             // 
             this.AutoScaleDimensions = new SizeF(7F, 17F);
             this.AutoScaleMode = AutoScaleMode.Font;
-            this.BackColor = Tema.AcikZemin;
+            this.BackColor = Color.FromArgb(245, 247, 250);
             this.CancelButton = this.btnKapat;
             this.ClientSize = new Size(1140, 740);
             this.Controls.Add(this.tlpGrafik);

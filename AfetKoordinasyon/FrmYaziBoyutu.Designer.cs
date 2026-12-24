@@ -83,7 +83,7 @@ namespace AfetKoordinasyon
             this.lblOnizleme.AutoSize = false;
             this.lblOnizleme.BackColor = Color.White;
             this.lblOnizleme.BorderStyle = BorderStyle.FixedSingle;
-            this.lblOnizleme.ForeColor = Tema.Ipucu;
+            this.lblOnizleme.ForeColor = Color.DimGray;
             this.lblOnizleme.Location = new Point(20, 58);
             this.lblOnizleme.Name = "lblOnizleme";
             this.lblOnizleme.Padding = new Padding(8, 0, 8, 0);
@@ -123,7 +123,7 @@ namespace AfetKoordinasyon
             // 
             this.AcceptButton = this.btnTamam;
             this.AutoScaleMode = AutoScaleMode.Dpi;
-            this.BackColor = Tema.AcikZemin;
+            this.BackColor = Color.FromArgb(245, 247, 250);
             this.CancelButton = this.btnIptal;
             this.ClientSize = new Size(380, 174);
             this.Controls.Add(this.btnIptal);

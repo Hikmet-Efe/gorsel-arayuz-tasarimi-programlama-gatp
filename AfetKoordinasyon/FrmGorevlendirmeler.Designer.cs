@@ -255,7 +255,7 @@ namespace AfetKoordinasyon
             // 
             this.lblKaynakStokBilgi.AutoSize = false;
             this.lblKaynakStokBilgi.Dock = DockStyle.Bottom;
-            this.lblKaynakStokBilgi.ForeColor = Tema.Ipucu;
+            this.lblKaynakStokBilgi.ForeColor = Color.DimGray;
             this.lblKaynakStokBilgi.Location = new Point(8, 166);
             this.lblKaynakStokBilgi.Name = "lblKaynakStokBilgi";
             this.lblKaynakStokBilgi.Size = new Size(375, 26);
@@ -418,7 +418,7 @@ namespace AfetKoordinasyon
             // 
             this.lblIpucu.AutoSize = false;
             this.lblIpucu.Dock = DockStyle.Top;
-            this.lblIpucu.ForeColor = Tema.Ipucu;
+            this.lblIpucu.ForeColor = Color.DimGray;
             this.lblIpucu.Location = new Point(12, 437);
             this.lblIpucu.Name = "lblIpucu";
             this.lblIpucu.Padding = new Padding(2, 6, 2, 2);
@@ -528,7 +528,7 @@ namespace AfetKoordinasyon
             // pnlForm
             // 
             this.pnlForm.AutoScroll = true;
-            this.pnlForm.BackColor = Tema.AcikZemin;
+            this.pnlForm.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlForm.Controls.Add(this.flpButonlar);
             this.pnlForm.Controls.Add(this.lblIpucu);
             this.pnlForm.Controls.Add(this.grpGorevDetay);
@@ -610,7 +610,7 @@ namespace AfetKoordinasyon
             // 
             this.dgvGorevlendirmeler.AllowUserToAddRows = false;
             this.dgvGorevlendirmeler.AllowUserToDeleteRows = false;
-            alternatingStyle.BackColor = Tema.AlternatifSatir;
+            alternatingStyle.BackColor = Color.FromArgb(248, 250, 252);
             this.dgvGorevlendirmeler.AlternatingRowsDefaultCellStyle = alternatingStyle;
             this.dgvGorevlendirmeler.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvGorevlendirmeler.BackgroundColor = Color.White;

@@ -453,7 +453,7 @@ namespace AfetKoordinasyon
             // 
             this.lblStokUyari.AutoSize = false;
             this.lblStokUyari.Dock = DockStyle.Bottom;
-            this.lblStokUyari.ForeColor = Tema.Uyari;
+            this.lblStokUyari.ForeColor = Color.SaddleBrown;
             this.lblStokUyari.Location = new Point(8, 196);
             this.lblStokUyari.Name = "lblStokUyari";
             this.lblStokUyari.Size = new Size(360, 28);
@@ -466,7 +466,7 @@ namespace AfetKoordinasyon
             // 
             this.lblIpucu.AutoSize = false;
             this.lblIpucu.Dock = DockStyle.Top;
-            this.lblIpucu.ForeColor = Tema.Ipucu;
+            this.lblIpucu.ForeColor = Color.DimGray;
             this.lblIpucu.Location = new Point(12, 419);
             this.lblIpucu.Name = "lblIpucu";
             this.lblIpucu.Padding = new Padding(2, 6, 2, 2);
@@ -576,7 +576,7 @@ namespace AfetKoordinasyon
             // pnlForm
             // 
             this.pnlForm.AutoScroll = true;
-            this.pnlForm.BackColor = Tema.AcikZemin;
+            this.pnlForm.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlForm.Controls.Add(this.flpButonlar);
             this.pnlForm.Controls.Add(this.lblIpucu);
             this.pnlForm.Controls.Add(this.grpStokBilgi);
@@ -654,7 +654,7 @@ namespace AfetKoordinasyon
             // 
             this.dgvKaynaklar.AllowUserToAddRows = false;
             this.dgvKaynaklar.AllowUserToDeleteRows = false;
-            alternatingStyle.BackColor = Tema.AlternatifSatir;
+            alternatingStyle.BackColor = Color.FromArgb(248, 250, 252);
             this.dgvKaynaklar.AlternatingRowsDefaultCellStyle = alternatingStyle;
             this.dgvKaynaklar.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvKaynaklar.BackgroundColor = Color.White;

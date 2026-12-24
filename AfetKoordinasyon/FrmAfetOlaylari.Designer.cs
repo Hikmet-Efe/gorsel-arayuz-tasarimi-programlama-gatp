@@ -306,7 +306,7 @@ namespace AfetKoordinasyon
             // 
             this.lblTarihUyari.AutoSize = false;
             this.lblTarihUyari.Dock = DockStyle.Bottom;
-            this.lblTarihUyari.ForeColor = Tema.Uyari;
+            this.lblTarihUyari.ForeColor = Color.SaddleBrown;
             this.lblTarihUyari.Location = new Point(8, 198);
             this.lblTarihUyari.Name = "lblTarihUyari";
             this.lblTarihUyari.Size = new Size(380, 26);
@@ -541,7 +541,7 @@ namespace AfetKoordinasyon
             // 
             this.lblIpucu.AutoSize = false;
             this.lblIpucu.Dock = DockStyle.Top;
-            this.lblIpucu.ForeColor = Tema.Ipucu;
+            this.lblIpucu.ForeColor = Color.DimGray;
             this.lblIpucu.Location = new Point(12, 511);
             this.lblIpucu.Name = "lblIpucu";
             this.lblIpucu.Padding = new Padding(2, 6, 2, 2);
@@ -652,7 +652,7 @@ namespace AfetKoordinasyon
             // Dock=Top kontroller alttan üste eklenir (en son eklenen en üstte görünür)
             // 
             this.pnlForm.AutoScroll = true;
-            this.pnlForm.BackColor = Tema.AcikZemin;
+            this.pnlForm.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlForm.Controls.Add(this.flpButonlar);
             this.pnlForm.Controls.Add(this.lblIpucu);
             this.pnlForm.Controls.Add(this.grpOlayDetay);
@@ -739,7 +739,7 @@ namespace AfetKoordinasyon
             // 
             this.dgvOlaylar.AllowUserToAddRows = false;
             this.dgvOlaylar.AllowUserToDeleteRows = false;
-            alternatingStyle.BackColor = Tema.AlternatifSatir;
+            alternatingStyle.BackColor = Color.FromArgb(248, 250, 252);
             this.dgvOlaylar.AlternatingRowsDefaultCellStyle = alternatingStyle;
             this.dgvOlaylar.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvOlaylar.BackgroundColor = Color.White;

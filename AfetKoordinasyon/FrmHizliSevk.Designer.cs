@@ -83,7 +83,7 @@ namespace AfetKoordinasyon
             // 
             // pnlUst
             // 
-            this.pnlUst.BackColor = Tema.AcikZemin;
+            this.pnlUst.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlUst.Controls.Add(this.lblHedefOlay);
             this.pnlUst.Controls.Add(this.cmbHedefOlay);
             this.pnlUst.Controls.Add(this.grpGorunum);
@@ -162,7 +162,7 @@ namespace AfetKoordinasyon
             // 
             this.lblYonerge.AutoSize = false;
             this.lblYonerge.Dock = DockStyle.Bottom;
-            this.lblYonerge.ForeColor = Tema.Ipucu;
+            this.lblYonerge.ForeColor = Color.DimGray;
             this.lblYonerge.Location = new Point(12, 52);
             this.lblYonerge.Name = "lblYonerge";
             this.lblYonerge.Size = new Size(996, 24);
@@ -324,7 +324,7 @@ namespace AfetKoordinasyon
             // pnlAlt
             // Dock sırası: önce Fill (lblSevkBilgi), sonra Right (flpAltButonlar)
             // 
-            this.pnlAlt.BackColor = Tema.AcikZemin;
+            this.pnlAlt.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlAlt.Controls.Add(this.lblSevkBilgi);
             this.pnlAlt.Controls.Add(this.flpAltButonlar);
             this.pnlAlt.Dock = DockStyle.Bottom;
@@ -339,7 +339,7 @@ namespace AfetKoordinasyon
             // 
             this.lblSevkBilgi.AutoSize = false;
             this.lblSevkBilgi.Dock = DockStyle.Fill;
-            this.lblSevkBilgi.ForeColor = Tema.Ipucu;
+            this.lblSevkBilgi.ForeColor = Color.DimGray;
             this.lblSevkBilgi.Location = new Point(12, 10);
             this.lblSevkBilgi.Name = "lblSevkBilgi";
             this.lblSevkBilgi.Size = new Size(748, 36);

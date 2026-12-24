@@ -369,7 +369,7 @@ namespace AfetKoordinasyon
             // 
             this.lblIpucu.AutoSize = false;
             this.lblIpucu.Dock = DockStyle.Top;
-            this.lblIpucu.ForeColor = Tema.Ipucu;
+            this.lblIpucu.ForeColor = Color.DimGray;
             this.lblIpucu.Location = new Point(12, 437);
             this.lblIpucu.Name = "lblIpucu";
             this.lblIpucu.Padding = new Padding(2, 6, 2, 2);
@@ -479,7 +479,7 @@ namespace AfetKoordinasyon
             // pnlForm
             // 
             this.pnlForm.AutoScroll = true;
-            this.pnlForm.BackColor = Tema.AcikZemin;
+            this.pnlForm.BackColor = Color.FromArgb(245, 247, 250);
             this.pnlForm.Controls.Add(this.flpButonlar);
             this.pnlForm.Controls.Add(this.lblIpucu);
             this.pnlForm.Controls.Add(this.grpDonanim);
@@ -562,7 +562,7 @@ namespace AfetKoordinasyon
             // 
             this.dgvEkipler.AllowUserToAddRows = false;
             this.dgvEkipler.AllowUserToDeleteRows = false;
-            alternatingStyle.BackColor = Tema.AlternatifSatir;
+            alternatingStyle.BackColor = Color.FromArgb(248, 250, 252);
             this.dgvEkipler.AlternatingRowsDefaultCellStyle = alternatingStyle;
             this.dgvEkipler.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvEkipler.BackgroundColor = Color.White;
