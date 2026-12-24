@@ -69,6 +69,7 @@ namespace AfetKoordinasyon
             this.btnGuncelle = new Button();
             this.btnSil = new Button();
             this.btnTemizle = new Button();
+            this.btnCsv = new Button();
             this.btnKapat = new Button();
 
             this.pnlListe = new Panel();
@@ -555,13 +556,14 @@ namespace AfetKoordinasyon
             this.flpButonlar.Controls.Add(this.btnGuncelle);
             this.flpButonlar.Controls.Add(this.btnSil);
             this.flpButonlar.Controls.Add(this.btnTemizle);
+            this.flpButonlar.Controls.Add(this.btnCsv);
             this.flpButonlar.Controls.Add(this.btnKapat);
             this.flpButonlar.Dock = DockStyle.Top;
             this.flpButonlar.FlowDirection = FlowDirection.LeftToRight;
             this.flpButonlar.Location = new Point(12, 549);
             this.flpButonlar.Name = "flpButonlar";
             this.flpButonlar.Padding = new Padding(0, 4, 0, 0);
-            this.flpButonlar.Size = new Size(396, 82);
+            this.flpButonlar.Size = new Size(396, 86);
             this.flpButonlar.TabIndex = 4;
             this.flpButonlar.WrapContents = true;
 
@@ -620,13 +622,26 @@ namespace AfetKoordinasyon
             this.btnTemizle.Click += new EventHandler(this.btnTemizle_Click);
 
             // 
+            // btnCsv
+            // 
+            this.btnCsv.Location = new Point(3, 46);
+            this.btnCsv.Margin = new Padding(3, 3, 6, 4);
+            this.btnCsv.Name = "btnCsv";
+            this.btnCsv.Size = new Size(108, 32);
+            this.btnCsv.TabIndex = 4;
+            this.btnCsv.Text = "CSV &Aktar...";
+            this.toolTip1.SetToolTip(this.btnCsv, "Ekranda görünen (aranmış/filtrelenmiş) afet olaylarını CSV olarak dışa aktarır.");
+            this.btnCsv.UseVisualStyleBackColor = true;
+            this.btnCsv.Click += new EventHandler(this.btnCsv_Click);
+
+            // 
             // btnKapat
             // 
-            this.btnKapat.Location = new Point(3, 46);
+            this.btnKapat.Location = new Point(120, 46);
             this.btnKapat.Margin = new Padding(3, 3, 6, 4);
             this.btnKapat.Name = "btnKapat";
             this.btnKapat.Size = new Size(90, 32);
-            this.btnKapat.TabIndex = 4;
+            this.btnKapat.TabIndex = 5;
             this.btnKapat.Text = "&Kapat";
             this.toolTip1.SetToolTip(this.btnKapat, "Pencereyi kapatır (Esc).");
             this.btnKapat.UseVisualStyleBackColor = true;
@@ -867,6 +882,7 @@ namespace AfetKoordinasyon
         private Button btnGuncelle;
         private Button btnSil;
         private Button btnTemizle;
+        private Button btnCsv;
         private Button btnKapat;
 
         private Panel pnlListe;

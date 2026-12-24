@@ -24,6 +24,7 @@ namespace AfetKoordinasyon
                 "  • Ctrl + 3  : Acil Yardım Kaynakları ve Stok Yönetimi\r\n" +
                 "  • Ctrl + 4  : Saha Görevlendirmeleri\r\n" +
                 "  • Ctrl + S  : Hızlı Ekip Sevk Ekranı (Sürükle-Bırak)\r\n" +
+                "  • Ctrl + G  : Gösterge Paneli (KPI Kartları ve 4 Canlı Grafik)\r\n" +
                 "  • F5        : Ana ekran özet kartlarını ve olay listesini yenile\r\n" +
                 "  • F1        : Bu kullanım kılavuzunu aç / öne getir\r\n" +
                 "  • Ctrl + Q  : Programdan güvenli çıkış\r\n" +
@@ -41,6 +42,13 @@ namespace AfetKoordinasyon
                 "    Verilen miktar stoktan otomatik düşülür; görev silinince veya değiştirilince stok güncellenir.\r\n\r\n" +
                 "  • Hızlı Ekip Sevk: Müsait ekipleri sol listeden sağdaki sevk listesine sürükleyip bırakabilir,\r\n" +
                 "    çift tıklayabilir, Enter tuşuna basabilir veya ortadaki aktarım butonlarını kullanabilirsiniz.\r\n\r\n" +
+                "  • Gösterge Paneli (Ctrl + G): Üstte 4 soru-temelli KPI kartı (toplam olay, bu ay bildirilen,\r\n" +
+                "    en sık görülen afet türü, kritik eşikteki kaynak sayısı) ve altta 4 canlı grafik (afet türü\r\n" +
+                "    sütun grafiği, aylık eğilim çizgi grafiği, durum payı pasta grafiği, kategori stok değeri\r\n" +
+                "    yatay çubuk grafiği) sunar.\r\n\r\n" +
+                "  • CSV Dışa Aktarma: Afet Olayları, Ekipler, Kaynaklar ve Görevlendirmeler ekranlarındaki\r\n" +
+                "    'CSV Aktar...' butonu o an ekranda görünen (aranmış/filtrelenmiş) satırları Türkçe Excel\r\n" +
+                "    uyumlu (UTF-8, noktalı virgül ayırıcılı) CSV dosyası olarak kaydeder.\r\n\r\n" +
                 "3. ARAMA VE DOĞRULAMA İPUÇLARI\r\n" +
                 "  • SQLite arama motoru Türkçe özel harflerde (İ, Ş, Ç, Ğ, Ü, Ö) büyük/küçük harfe duyarlıdır;\r\n" +
                 "    örneğin 'İzmir' aramak için baş harfi büyük 'İzmir' yazmanız önerilir.\r\n" +

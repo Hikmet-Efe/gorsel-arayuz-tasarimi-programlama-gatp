@@ -1,5 +1,10 @@
+using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
+using System.IO;
+using System.Linq;
+using System.Text;
 using System.Windows.Forms;
 
 namespace AfetKoordinasyon
@@ -12,7 +17,7 @@ namespace AfetKoordinasyon
     {
         // --- Proje ve Ders Sabitleri ---
         public const string UygulamaAdi = "Afet ve Acil Durum Koordinasyon Sistemi";
-        public const string Surum = "v1.0 (Hafta 1–12)";
+        public const string Surum = "v1.3 (Hafta 1–13 Final Sürümü)";
         public const string DersAdi = "Görsel Arayüz Tasarımı ve Programlama (YBS 3. Sınıf)";
         public const string GrupUyeleri = "Hamdi Gökmen Solak\r\nAbdulbaki Bozbek\r\nHikmet Mete Efe";
 
@@ -196,6 +201,54 @@ namespace AfetKoordinasyon
                 "Van Bölge Deposu"
             });
             return depolar;
+        }
+
+        /// <summary>
+        /// Hafta 13 (Dışa Aktarma): DataGridView'de o an ekranda görünen (filtrelenmiş/aranmış)
+        /// satırları ve yalnızca görünür sütunları noktalı virgül (;) ayırıcılı UTF-8 BOM CSV olarak kaydeder.
+        /// </summary>
+        public static int DataGridViewCsvKaydet(DataGridView dgv, string dosyaYolu)
+        {
+            List<DataGridViewColumn> gorunurSutunlar = dgv.Columns
+                .Cast<DataGridViewColumn>()
+                .Where(c => c.Visible)
+                .OrderBy(c => c.DisplayIndex)
+                .ToList();
+
+            List<string> satirlar = new List<string>();
+            satirlar.Add(string.Join(";", gorunurSutunlar.Select(c => CsvHucreTemizle(c.HeaderText))));
+
+            int aktarilanSatir = 0;
+            foreach (DataGridViewRow r in dgv.Rows)
+            {
+                if (r.IsNewRow) continue;
+
+                string[] hucreler = new string[gorunurSutunlar.Count];
+                for (int i = 0; i < gorunurSutunlar.Count; i++)
+                {
+                    DataGridViewCell hucre = r.Cells[gorunurSutunlar[i].Index];
+                    object deger = hucre.FormattedValue ?? hucre.Value;
+                    hucreler[i] = CsvHucreTemizle(Convert.ToString(deger ?? ""));
+                }
+
+                satirlar.Add(string.Join(";", hucreler));
+                aktarilanSatir++;
+            }
+
+            File.WriteAllLines(dosyaYolu, satirlar, new UTF8Encoding(true));
+            return aktarilanSatir;
+        }
+
+        private static string CsvHucreTemizle(string metin)
+        {
+            if (string.IsNullOrEmpty(metin))
+                return "";
+
+            string temiz = metin.Replace("\r\n", " ").Replace("\r", " ").Replace("\n", " ").Trim();
+            if (temiz.Contains(";") || temiz.Contains("\""))
+                return "\"" + temiz.Replace("\"", "\"\"") + "\"";
+
+            return temiz;
         }
     }
 }

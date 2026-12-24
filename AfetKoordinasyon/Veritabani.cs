@@ -93,50 +93,92 @@ public static class Vt
         if (olaySayisi > 0 || ekipSayisi > 0 || kaynakSayisi > 0)
             return;
 
-        // --- 6 Afet Olayı ---
+        // --- 12 Afet Olayı (5 farklı ay: 2026-08..2026-12, 6 farklı tür, 4 farklı durum) ---
         long olay1 = Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
-            "@kod", "AFT-2026-001", "@tur", "Deprem", "@il", "İzmir", "@ilce", "Bayraklı",
-            "@tarih", "2026-10-18", "@siddet", "Kritik", "@etkilenen", 1450, "@durum", "Müdahale Sürüyor",
-            "@acil", 1, "@aciklama", "5.8 büyüklüğünde deprem sonrası arama kurtarma ve geçici barınma çalışmaları devam ediyor.");
+            "@kod", "AFT-2026-001", "@tur", "Orman Yangını", "@il", "Antalya", "@ilce", "Manavgat",
+            "@tarih", "2026-08-09", "@siddet", "Yüksek", "@etkilenen", 410, "@durum", "Kapandı",
+            "@acil", 0, "@aciklama", "Kırsal alanda başlayan orman yangını tamamen söndürüldü, soğutma ve hasar tespiti tamamlandı.");
 
         long olay2 = Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
-            "@kod", "AFT-2026-002", "@tur", "Sel / Su Baskını", "@il", "Rize", "@ilce", "Çayeli",
-            "@tarih", "2026-10-25", "@siddet", "Yüksek", "@etkilenen", 380, "@durum", "Aktif",
-            "@acil", 1, "@aciklama", "Şiddetli yağış nedeniyle dere taşkını ve iki mahallede ulaşım kesintisi yaşandı.");
+            "@kod", "AFT-2026-002", "@tur", "Deprem", "@il", "Balıkesir", "@ilce", "Edremit",
+            "@tarih", "2026-08-22", "@siddet", "Orta", "@etkilenen", 180, "@durum", "Kapandı",
+            "@acil", 0, "@aciklama", "4.9 büyüklüğündeki deprem sonrası taramalar tamamlandı, ağır hasarlı yapı tespit edilmedi.");
 
         long olay3 = Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
             "@kod", "AFT-2026-003", "@tur", "Orman Yangını", "@il", "Muğla", "@ilce", "Marmaris",
             "@tarih", "2026-09-12", "@siddet", "Kritik", "@etkilenen", 620, "@durum", "Kontrol Altında",
-            "@acil", 1, "@aciklama", "Kuvvetli rüzgarla yayılan yangın havadan ve karadan müdahale ile çevrelendi.");
+            "@acil", 1, "@aciklama", "Kuvvetli rüzgarla yayılan yangın havadan ve karadan müdahale ile çevrelendi, nöbet sürüyor.");
 
-        long olay4 = Ekle(
+        Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
-            "@kod", "AFT-2026-004", "@tur", "Heyelan", "@il", "Artvin", "@ilce", "Hopa",
-            "@tarih", "2026-11-04", "@siddet", "Orta", "@etkilenen", 95, "@durum", "Müdahale Sürüyor",
+            "@kod", "AFT-2026-004", "@tur", "Sel / Su Baskını", "@il", "Trabzon", "@ilce", "Araklı",
+            "@tarih", "2026-09-26", "@siddet", "Orta", "@etkilenen", 215, "@durum", "Kapandı",
+            "@acil", 0, "@aciklama", "Sağanak sonrası taşan dere yatağı temizlendi, tahliye edilen vatandaşlar evlerine döndü.");
+
+        long olay5 = Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-005", "@tur", "Deprem", "@il", "İzmir", "@ilce", "Bayraklı",
+            "@tarih", "2026-10-14", "@siddet", "Kritik", "@etkilenen", 1450, "@durum", "Müdahale Sürüyor",
+            "@acil", 1, "@aciklama", "5.8 büyüklüğünde deprem sonrası arama kurtarma ve geçici barınma çalışmaları devam ediyor.");
+
+        long olay6 = Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-006", "@tur", "Sel / Su Baskını", "@il", "Rize", "@ilce", "Çayeli",
+            "@tarih", "2026-10-21", "@siddet", "Yüksek", "@etkilenen", 380, "@durum", "Müdahale Sürüyor",
+            "@acil", 1, "@aciklama", "Şiddetli yağış nedeniyle dere taşkını ve iki mahallede ulaşım kesintisi yaşandı.");
+
+        Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-007", "@tur", "Fırtına", "@il", "İstanbul", "@ilce", "Silivri",
+            "@tarih", "2026-10-29", "@siddet", "Düşük", "@etkilenen", 120, "@durum", "Kontrol Altında",
+            "@acil", 0, "@aciklama", "Şiddetli lodos nedeniyle çatı uçmaları ve enerji hattı arızaları büyük ölçüde giderildi.");
+
+        long olay8 = Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-008", "@tur", "Heyelan", "@il", "Artvin", "@ilce", "Hopa",
+            "@tarih", "2026-11-06", "@siddet", "Orta", "@etkilenen", 95, "@durum", "Müdahale Sürüyor",
             "@acil", 1, "@aciklama", "Karayolu kenarındaki yamaçta toprak kayması oluştu, 12 hane tedbiren tahliye edildi.");
 
         Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
-            "@kod", "AFT-2026-005", "@tur", "Çığ", "@il", "Van", "@ilce", "Bahçesaray",
-            "@tarih", "2026-02-14", "@siddet", "Yüksek", "@etkilenen", 45, "@durum", "Kapandı",
-            "@acil", 0, "@aciklama", "Yüksek kesimlerde çığ düşmesi sonucu kapanan yol açıldı, mahsur kalanlar kurtarıldı.");
+            "@kod", "AFT-2026-009", "@tur", "Deprem", "@il", "Malatya", "@ilce", "Yeşilyurt",
+            "@tarih", "2026-11-19", "@siddet", "Yüksek", "@etkilenen", 740, "@durum", "Müdahale Sürüyor",
+            "@acil", 1, "@aciklama", "5.3 büyüklüğündeki artçı sarsıntı sonrası çadır kent ve mobil sağlık noktaları kuruldu.");
 
         Ekle(
             "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
             "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
-            "@kod", "AFT-2026-006", "@tur", "Fırtına", "@il", "İstanbul", "@ilce", "Silivri",
-            "@tarih", "2026-11-15", "@siddet", "Düşük", "@etkilenen", 120, "@durum", "Kontrol Altında",
-            "@acil", 0, "@aciklama", "Şiddetli lodos nedeniyle çatı uçmaları ve enerji hattı arızaları gideriliyor.");
+            "@kod", "AFT-2026-010", "@tur", "Çığ", "@il", "Van", "@ilce", "Bahçesaray",
+            "@tarih", "2026-12-05", "@siddet", "Yüksek", "@etkilenen", 65, "@durum", "Aktif",
+            "@acil", 1, "@aciklama", "Yoğun kar yağışı sonrası yüksek geçitte çığ düştü, yol açma ve tahliye çalışması sürüyor.");
 
-        // --- 6 Müdahale Ekibi ---
+        Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-011", "@tur", "Sel / Su Baskını", "@il", "Mersin", "@ilce", "Tarsus",
+            "@tarih", "2026-12-14", "@siddet", "Yüksek", "@etkilenen", 310, "@durum", "Aktif",
+            "@acil", 1, "@aciklama", "Kuvvetli kış yağışıyla alçak kesimlerde su baskını oluştu, tahliye pompaları devreye alındı.");
+
+        long olay12 = Ekle(
+            "INSERT INTO AfetOlaylari (OlayKodu, OlayTuru, Il, Ilce, Tarih, SiddetSeviyesi, EtkilenenKisi, Durum, AcilYardimGerekli, Aciklama) " +
+            "VALUES (@kod, @tur, @il, @ilce, @tarih, @siddet, @etkilenen, @durum, @acil, @aciklama)",
+            "@kod", "AFT-2026-012", "@tur", "Deprem", "@il", "Kahramanmaraş", "@ilce", "Elbistan",
+            "@tarih", "2026-12-21", "@siddet", "Kritik", "@etkilenen", 920, "@durum", "Aktif",
+            "@acil", 1, "@aciklama", "5.6 büyüklüğünde deprem kaydedildi, bölgeye takviye arama kurtarma ve haberleşme ekipleri sevk ediliyor.");
+
+        // --- 8 Müdahale Ekibi (4 görevde [Musait = 0], 4 müsait [Musait = 1, 4 farklı uzmanlık]) ---
         long ekip1 = Ekle(
             "INSERT INTO Ekipler (EkipKodu, EkipAdi, Uzmanlik, LiderAdSoyad, Telefon, PersonelSayisi, Donanimlar, Musait) " +
             "VALUES (@kod, @ad, @uzm, @lider, @tel, @pers, @don, @musait)",
@@ -177,93 +219,128 @@ public static class Vt
             "VALUES (@kod, @ad, @uzm, @lider, @tel, @pers, @don, @musait)",
             "@kod", "EKP-006", "@ad", "Marmara Psikososyal Destek Ekibi", "@uzm", "Psikososyal Destek",
             "@lider", "Ayşe Öztürk", "@tel", "0538 960 66 06", "@pers", 9,
-            "@don", "İlk Yardım Kiti, Arazi Aracı", "@musait", 0);
+            "@don", "İlk Yardım Kiti, Arazi Aracı", "@musait", 1);
 
-        // --- 8 Acil Yardım Kaynağı (2 tanesi kritik eşik altında) ---
+        long ekip7 = Ekle(
+            "INSERT INTO Ekipler (EkipKodu, EkipAdi, Uzmanlik, LiderAdSoyad, Telefon, PersonelSayisi, Donanimlar, Musait) " +
+            "VALUES (@kod, @ad, @uzm, @lider, @tel, @pers, @don, @musait)",
+            "@kod", "EKP-007", "@ad", "Anadolu Arama Kurtarma Timi", "@uzm", "Arama Kurtarma",
+            "@lider", "Emre Aydın", "@tel", "0534 770 77 07", "@pers", 15,
+            "@don", "Termal Kamera, Ağır Kurtarma Seti, Jeneratör", "@musait", 1);
+
+        Ekle(
+            "INSERT INTO Ekipler (EkipKodu, EkipAdi, Uzmanlik, LiderAdSoyad, Telefon, PersonelSayisi, Donanimlar, Musait) " +
+            "VALUES (@kod, @ad, @uzm, @lider, @tel, @pers, @don, @musait)",
+            "@kod", "EKP-008", "@ad", "Akdeniz UMKE Sağlık Timi", "@uzm", "Sağlık / UMKE",
+            "@lider", "Dr. Hakan Şahin", "@tel", "0539 880 88 08", "@pers", 11,
+            "@don", "İlk Yardım Kiti, Uydu Telefonu, Arazi Aracı", "@musait", 1);
+
+        // --- 10 Acil Yardım Kaynağı (6 kategorinin tamamı, 3 tanesi kritik eşik altında) ---
         long kyn1 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-001", "@ad", "Aile Tipi Afet Çadırı", "@kat", "Barınma",
             "@miktar", 240, "@birim", "Adet", "@esik", 50, "@maliyet", 8500.00,
-            "@depo", "İzmir Bölge Deposu", "@tarih", "2026-11-18");
+            "@depo", "İzmir Bölge Deposu", "@tarih", "2026-12-18");
 
         Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-002", "@ad", "Termal Battaniye", "@kat", "Barınma",
             "@miktar", 1200, "@birim", "Adet", "@esik", 300, "@maliyet", 180.00,
-            "@depo", "Ankara Merkez Deposu", "@tarih", "2026-11-17");
+            "@depo", "Ankara Merkez Deposu", "@tarih", "2026-12-17");
 
-        Ekle(
+        long kyn3 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-003", "@ad", "Acil Gıda Kumanya Kolisi", "@kat", "Gıda ve Su",
             "@miktar", 650, "@birim", "Koli", "@esik", 150, "@maliyet", 420.00,
-            "@depo", "Samsun Lojistik Deposu", "@tarih", "2026-11-19");
+            "@depo", "Samsun Lojistik Deposu", "@tarih", "2026-12-19");
 
         long kyn4 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-004", "@ad", "İçme Suyu Paleti (1.5L)", "@kat", "Gıda ve Su",
             "@miktar", 40, "@birim", "Koli", "@esik", 60, "@maliyet", 260.00,
-            "@depo", "Trabzon Bölge Deposu", "@tarih", "2026-11-19");
+            "@depo", "Trabzon Bölge Deposu", "@tarih", "2026-12-19");
 
         long kyn5 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-005", "@ad", "Travma ve İlk Yardım Çantası", "@kat", "Sağlık / İlaç",
             "@miktar", 145, "@birim", "Set", "@esik", 40, "@maliyet", 1650.00,
-            "@depo", "İzmir Bölge Deposu", "@tarih", "2026-11-16");
+            "@depo", "İzmir Bölge Deposu", "@tarih", "2026-12-16");
 
         long kyn6 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-006", "@ad", "Hidrolik Kesme Ayırma Seti", "@kat", "Arama Kurtarma Ekipmanı",
             "@miktar", 12, "@birim", "Set", "@esik", 15, "@maliyet", 42000.00,
-            "@depo", "Ankara Merkez Deposu", "@tarih", "2026-11-15");
+            "@depo", "Ankara Merkez Deposu", "@tarih", "2026-12-15");
 
         long kyn7 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-007", "@ad", "Taşınabilir Dizel Jeneratör", "@kat", "Enerji / Isınma",
             "@miktar", 38, "@birim", "Adet", "@esik", 10, "@maliyet", 28500.00,
-            "@depo", "İstanbul Avrupa Deposu", "@tarih", "2026-11-14");
+            "@depo", "İstanbul Avrupa Deposu", "@tarih", "2026-12-14");
 
         long kyn8 = Ekle(
             "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
             "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
             "@kod", "KYN-008", "@ad", "Motorin Yakıt Bidonu", "@kat", "Araç / Yakıt",
             "@miktar", 1800, "@birim", "Litre", "@esik", 500, "@maliyet", 44.50,
-            "@depo", "Muğla Saha Deposu", "@tarih", "2026-11-18");
+            "@depo", "Muğla Saha Deposu", "@tarih", "2026-12-18");
 
-        // --- 6 Saha Görevlendirmesi ---
+        Ekle(
+            "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
+            "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
+            "@kod", "KYN-009", "@ad", "Kışlık Uyku Tulumu", "@kat", "Barınma",
+            "@miktar", 25, "@birim", "Adet", "@esik", 40, "@maliyet", 950.00,
+            "@depo", "Van Bölge Deposu", "@tarih", "2026-12-20");
+
+        long kyn10 = Ekle(
+            "INSERT INTO Kaynaklar (KaynakKodu, KaynakAdi, Kategori, Miktar, Birim, KritikEsik, BirimMaliyet, DepoKonumu, SonGuncelleme) " +
+            "VALUES (@kod, @ad, @kat, @miktar, @birim, @esik, @maliyet, @depo, @tarih)",
+            "@kod", "KYN-010", "@ad", "Saha Telsiz ve Şarj İstasyonu", "@kat", "Arama Kurtarma Ekipmanı",
+            "@miktar", 64, "@birim", "Set", "@esik", 20, "@maliyet", 6800.00,
+            "@depo", "Adana Akdeniz Deposu", "@tarih", "2026-12-21");
+
+        // --- 8 Saha Görevlendirmesi (Aktif görevler yalnızca Musait = 0 olan 4 ekipte, Tamamlandı görevler Musait = 1 ekiplerde) ---
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
             "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
-            "@o", olay1, "@e", ekip1, "@k", kyn6, "@m", 2,
-            "@t", "2026-10-18", "@oncelik", "Kritik", "@durum", "Görevde",
+            "@o", olay5, "@e", ekip1, "@k", kyn6, "@m", 2,
+            "@t", "2026-10-14", "@oncelik", "Kritik", "@durum", "Görevde",
             "@not", "Bayraklı 3. bölge enkaz arama çalışması.");
 
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
             "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
-            "@o", olay1, "@e", ekip2, "@k", kyn5, "@m", 15,
-            "@t", "2026-10-18", "@oncelik", "Kritik", "@durum", "Görevde",
+            "@o", olay5, "@e", ekip2, "@k", kyn5, "@m", 15,
+            "@t", "2026-10-14", "@oncelik", "Kritik", "@durum", "Görevde",
             "@not", "Sahra triyaj çadırı sağlık desteği.");
 
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
             "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
-            "@o", olay1, "@e", ekip6, "@k", kyn1, "@m", 30,
-            "@t", "2026-10-19", "@oncelik", "Yüksek", "@durum", "Görevde",
-            "@not", "Geçici barınma alanında aile destek koordinasyonu.");
+            "@o", olay6, "@e", ekip4, "@k", kyn4, "@m", 25,
+            "@t", "2026-10-21", "@oncelik", "Yüksek", "@durum", "Yolda",
+            "@not", "Çayeli merkez ve iki köye temiz su ve kumanya sevki.");
 
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
             "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
-            "@o", olay2, "@e", ekip4, "@k", kyn4, "@m", 25,
-            "@t", "2026-10-25", "@oncelik", "Yüksek", "@durum", "Yolda",
-            "@not", "Çayeli merkez ve iki köye temiz su ve kumanya sevki.");
+            "@o", olay8, "@e", ekip5, "@k", kyn7, "@m", 3,
+            "@t", "2026-11-06", "@oncelik", "Normal", "@durum", "Görevde",
+            "@not", "Kesintili bölgede kesintisiz telsiz ve uydu iletişimi sağlanıyor.");
+
+        Calistir(
+            "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
+            "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
+            "@o", olay12, "@e", ekip1, "@k", kyn10, "@m", 8,
+            "@t", "2026-12-21", "@oncelik", "Kritik", "@durum", "Yolda",
+            "@not", "Elbistan takviye arama kurtarma ve haberleşme desteği.");
 
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
@@ -275,9 +352,16 @@ public static class Vt
         Calistir(
             "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
             "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
-            "@o", olay4, "@e", ekip5, "@k", kyn7, "@m", 3,
-            "@t", "2026-11-04", "@oncelik", "Normal", "@durum", "Görevde",
-            "@not", "Kesintili bölgede kesintisiz telsiz ve uydu iletişimi sağlanıyor.");
+            "@o", olay1, "@e", ekip6, "@k", kyn1, "@m", 30,
+            "@t", "2026-08-10", "@oncelik", "Yüksek", "@durum", "Tamamlandı",
+            "@not", "Manavgat geçici barınma alanında psikososyal destek tamamlandı.");
+
+        Calistir(
+            "INSERT INTO Gorevlendirmeler (OlayId, EkipId, KaynakId, VerilenMiktar, GorevTarihi, Oncelik, Durum, Notlar) " +
+            "VALUES (@o, @e, @k, @m, @t, @oncelik, @durum, @not)",
+            "@o", olay2, "@e", ekip7, "@k", kyn3, "@m", 40,
+            "@t", "2026-08-23", "@oncelik", "Normal", "@durum", "Tamamlandı",
+            "@not", "Edremit saha taraması ve kumanya dağıtımı tamamlandı.");
     }
 
     // ------------------------------------------------------------------

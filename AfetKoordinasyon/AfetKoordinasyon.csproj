@@ -13,6 +13,7 @@
   <ItemGroup>
     <!-- Hafta 11: SQLite veritabanı paketi (.Core olanı DEĞİL, tam paket) -->
     <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
   </ItemGroup>
 
 </Project>

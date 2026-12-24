@@ -1,5 +1,6 @@
 using System;
 using System.Data;
+using System.IO;
 using System.Windows.Forms;
 
 namespace AfetKoordinasyon
@@ -521,6 +522,22 @@ namespace AfetKoordinasyon
         private void btnTemizle_Click(object sender, EventArgs e)
         {
             FormuTemizle(true);
+        }
+
+        private void btnCsv_Click(object sender, EventArgs e)
+        {
+            using (SaveFileDialog d = new SaveFileDialog())
+            {
+                d.Filter = "CSV dosyası (*.csv)|*.csv";
+                d.FileName = "kaynaklar.csv";
+                if (d.ShowDialog(this) != DialogResult.OK)
+                    return;
+
+                int adet = Tema.DataGridViewCsvKaydet(dgvKaynaklar, d.FileName);
+                lblIpucu.ForeColor = Tema.Basari;
+                lblIpucu.Text = $"{adet} kayıt CSV olarak dışa aktarıldı.";
+                lblDurum.Text = $"{adet} kayıt CSV olarak dışa aktarıldı: {Path.GetFileName(d.FileName)}";
+            }
         }
 
         private void btnKapat_Click(object sender, EventArgs e)

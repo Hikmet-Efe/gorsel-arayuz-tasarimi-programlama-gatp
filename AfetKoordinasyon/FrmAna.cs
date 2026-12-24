@@ -111,16 +111,16 @@ namespace AfetKoordinasyon
                 dgvSonOlaylar.Columns["Id"].Visible = false;
             dgvSonOlaylar.ClearSelection();
 
-            // Sağ alt panel: Operasyon özeti ve Hafta 13 grafik eklenti alanı
+            // Sağ alt panel: Operasyon özeti ve Hafta 13 Gösterge Paneli erişimi
             int gorevdekiEkip = toplamEkip - musaitEkip;
             lblDashboardBilgi.Text =
                 $"• Aktif / Toplam Olay: {aktifOlay} / {toplamOlay}\r\n" +
                 $"• Aktif Olaylarda Etkilenen: {toplamEtkilenen:N0} kişi\r\n" +
                 $"• Ekip Durumu: {musaitEkip} müsait, {gorevdekiEkip} görevde\r\n" +
-                $"• Kayıtlı Yardım Kaynağı: {toplamKaynak} kalem ({kritikStok} kritik eşikte)\r\n" +
-                $"• Toplam Depo Stok Değeri: {toplamStokDegeri:N2} TL\r\n" +
+                $"• Yardım Kaynağı: {toplamKaynak} kalem ({kritikStok} kritik eşikte)\r\n" +
+                $"• Toplam Stok Değeri: {toplamStokDegeri:N2} TL\r\n" +
                 $"• Aktif Saha Görevlendirmesi: {aktifGorev}\r\n\r\n" +
-                $"Not: Bu alan Hafta 13 gösterge paneli ve canlı grafik bileşenleri için ayrılmıştır.";
+                $"4 KPI kartı ve 4 canlı grafik (sütun, çizgi, pasta, yatay çubuk) için alttaki butonu veya Ctrl+G kısayolunu kullanın.";
         }
 
         // --- MODÜL FORMLARINI AÇMA YARDIMCISI (Hafta 8 Modal ShowDialog) ---
@@ -201,6 +201,9 @@ namespace AfetKoordinasyon
                 : "Özet kartları gizlendi.";
         }
 
+        private void mnuGostergePaneli_Click(object sender, EventArgs e)
+            => ModulAc(new FrmGostergePaneli(), "Gösterge Paneli ekranından dönüldü — özet güncellendi.");
+
         // --- MENÜ OLAYLARI (YARDIM — Hafta 8 Modeless vs Modal) ---
 
         private void mnuKilavuz_Click(object sender, EventArgs e)
@@ -238,6 +241,8 @@ namespace AfetKoordinasyon
         private void btnKaynaklar_Click(object sender, EventArgs e) => mnuKaynaklar_Click(sender, e);
         private void btnGorevlendirmeler_Click(object sender, EventArgs e) => mnuGorevlendirmeler_Click(sender, e);
         private void btnHizliSevk_Click(object sender, EventArgs e) => mnuHizliSevk_Click(sender, e);
+        private void btnGostergePaneli_Click(object sender, EventArgs e) => mnuGostergePaneli_Click(sender, e);
+        private void btnPanelAc_Click(object sender, EventArgs e) => mnuGostergePaneli_Click(sender, e);
 
         private void dgvSonOlaylar_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {

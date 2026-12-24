@@ -82,12 +82,14 @@ namespace AfetKoordinasyon
             this.btnKaynaklar = new Button();
             this.btnGorevlendirmeler = new Button();
             this.btnHizliSevk = new Button();
+            this.btnGostergePaneli = new Button();
 
             this.tlpAltBolum = new TableLayoutPanel();
             this.grpSonOlaylar = new GroupBox();
             this.dgvSonOlaylar = new DataGridView();
             this.grpDashboardHazirlik = new GroupBox();
             this.lblDashboardBilgi = new Label();
+            this.btnPanelAc = new Button();
 
             this.toolTip1 = new ToolTip(this.components);
 
@@ -255,12 +257,14 @@ namespace AfetKoordinasyon
             this.mnuYaziBoyutu.Click += new EventHandler(this.mnuYaziBoyutu_Click);
 
             // 
-            // mnuGostergePaneli (Hafta 8: kullanılamayan öğe gizlenmez, soluk gösterilir — Hafta 13 hazırlığı)
+            // mnuGostergePaneli (Hafta 13: Canlı KPI kartları ve 4 grafikli gösterge paneli)
             // 
-            this.mnuGostergePaneli.Enabled = false;
+            this.mnuGostergePaneli.Enabled = true;
             this.mnuGostergePaneli.Name = "mnuGostergePaneli";
+            this.mnuGostergePaneli.ShortcutKeys = Keys.Control | Keys.G;
             this.mnuGostergePaneli.Size = new Size(260, 24);
-            this.mnuGostergePaneli.Text = "Gösterge &Paneli (Hafta 13)...";
+            this.mnuGostergePaneli.Text = "Gösterge &Paneli...";
+            this.mnuGostergePaneli.Click += new EventHandler(this.mnuGostergePaneli_Click);
 
             // 
             // mnuOzetGoster
@@ -598,6 +602,7 @@ namespace AfetKoordinasyon
             this.flpModuller.Controls.Add(this.btnKaynaklar);
             this.flpModuller.Controls.Add(this.btnGorevlendirmeler);
             this.flpModuller.Controls.Add(this.btnHizliSevk);
+            this.flpModuller.Controls.Add(this.btnGostergePaneli);
             this.flpModuller.Dock = DockStyle.Fill;
             this.flpModuller.FlowDirection = FlowDirection.LeftToRight;
             this.flpModuller.Location = new Point(10, 24);
@@ -610,9 +615,9 @@ namespace AfetKoordinasyon
             // btnAfetOlaylari
             // 
             this.btnAfetOlaylari.Location = new Point(3, 3);
-            this.btnAfetOlaylari.Margin = new Padding(3, 3, 10, 3);
+            this.btnAfetOlaylari.Margin = new Padding(3, 3, 8, 3);
             this.btnAfetOlaylari.Name = "btnAfetOlaylari";
-            this.btnAfetOlaylari.Size = new Size(155, 38);
+            this.btnAfetOlaylari.Size = new Size(150, 38);
             this.btnAfetOlaylari.TabIndex = 0;
             this.btnAfetOlaylari.Text = "&Afet Olayları";
             this.toolTip1.SetToolTip(this.btnAfetOlaylari, "Afet olaylarını ekle, güncelle, sil ve filtrele (Ctrl+1).");
@@ -622,10 +627,10 @@ namespace AfetKoordinasyon
             // 
             // btnEkipler
             // 
-            this.btnEkipler.Location = new Point(168, 3);
-            this.btnEkipler.Margin = new Padding(3, 3, 10, 3);
+            this.btnEkipler.Location = new Point(164, 3);
+            this.btnEkipler.Margin = new Padding(3, 3, 8, 3);
             this.btnEkipler.Name = "btnEkipler";
-            this.btnEkipler.Size = new Size(155, 38);
+            this.btnEkipler.Size = new Size(150, 38);
             this.btnEkipler.TabIndex = 1;
             this.btnEkipler.Text = "&Müdahale Ekipleri";
             this.toolTip1.SetToolTip(this.btnEkipler, "Müdahale ekiplerini, uzmanlıklarını ve donanımlarını yönet (Ctrl+2).");
@@ -635,10 +640,10 @@ namespace AfetKoordinasyon
             // 
             // btnKaynaklar
             // 
-            this.btnKaynaklar.Location = new Point(333, 3);
-            this.btnKaynaklar.Margin = new Padding(3, 3, 10, 3);
+            this.btnKaynaklar.Location = new Point(325, 3);
+            this.btnKaynaklar.Margin = new Padding(3, 3, 8, 3);
             this.btnKaynaklar.Name = "btnKaynaklar";
-            this.btnKaynaklar.Size = new Size(155, 38);
+            this.btnKaynaklar.Size = new Size(150, 38);
             this.btnKaynaklar.TabIndex = 2;
             this.btnKaynaklar.Text = "&Yardım Kaynakları";
             this.toolTip1.SetToolTip(this.btnKaynaklar, "Acil yardım kaynakları ve kritik stok eşiklerini yönet (Ctrl+3).");
@@ -648,10 +653,10 @@ namespace AfetKoordinasyon
             // 
             // btnGorevlendirmeler
             // 
-            this.btnGorevlendirmeler.Location = new Point(498, 3);
-            this.btnGorevlendirmeler.Margin = new Padding(3, 3, 10, 3);
+            this.btnGorevlendirmeler.Location = new Point(486, 3);
+            this.btnGorevlendirmeler.Margin = new Padding(3, 3, 8, 3);
             this.btnGorevlendirmeler.Name = "btnGorevlendirmeler";
-            this.btnGorevlendirmeler.Size = new Size(155, 38);
+            this.btnGorevlendirmeler.Size = new Size(150, 38);
             this.btnGorevlendirmeler.TabIndex = 3;
             this.btnGorevlendirmeler.Text = "&Görevlendirmeler";
             this.toolTip1.SetToolTip(this.btnGorevlendirmeler, "Olaylara ekip ve kaynak atamalarını yönet (Ctrl+4).");
@@ -661,15 +666,28 @@ namespace AfetKoordinasyon
             // 
             // btnHizliSevk
             // 
-            this.btnHizliSevk.Location = new Point(663, 3);
-            this.btnHizliSevk.Margin = new Padding(3, 3, 10, 3);
+            this.btnHizliSevk.Location = new Point(647, 3);
+            this.btnHizliSevk.Margin = new Padding(3, 3, 8, 3);
             this.btnHizliSevk.Name = "btnHizliSevk";
-            this.btnHizliSevk.Size = new Size(155, 38);
+            this.btnHizliSevk.Size = new Size(150, 38);
             this.btnHizliSevk.TabIndex = 4;
             this.btnHizliSevk.Text = "&Hızlı Ekip Sevk";
             this.toolTip1.SetToolTip(this.btnHizliSevk, "Müsait ekipleri sürükle-bırak veya klavye ile hızlıca sevk et (Ctrl+S).");
             this.btnHizliSevk.UseVisualStyleBackColor = true;
             this.btnHizliSevk.Click += new EventHandler(this.btnHizliSevk_Click);
+
+            // 
+            // btnGostergePaneli
+            // 
+            this.btnGostergePaneli.Location = new Point(808, 3);
+            this.btnGostergePaneli.Margin = new Padding(3, 3, 8, 3);
+            this.btnGostergePaneli.Name = "btnGostergePaneli";
+            this.btnGostergePaneli.Size = new Size(150, 38);
+            this.btnGostergePaneli.TabIndex = 5;
+            this.btnGostergePaneli.Text = "Gösterge &Paneli...";
+            this.toolTip1.SetToolTip(this.btnGostergePaneli, "KPI kartları ve 4 canlı grafikli gösterge panelini aç (Ctrl+G).");
+            this.btnGostergePaneli.UseVisualStyleBackColor = true;
+            this.btnGostergePaneli.Click += new EventHandler(this.btnGostergePaneli_Click);
 
             // 
             // tlpAltBolum
@@ -727,8 +745,10 @@ namespace AfetKoordinasyon
 
             // 
             // grpDashboardHazirlik
+            // Dock Z-sırası: Fill (lblDashboardBilgi) -> Bottom (btnPanelAc)
             // 
             this.grpDashboardHazirlik.Controls.Add(this.lblDashboardBilgi);
+            this.grpDashboardHazirlik.Controls.Add(this.btnPanelAc);
             this.grpDashboardHazirlik.Dock = DockStyle.Fill;
             this.grpDashboardHazirlik.Location = new Point(682, 10);
             this.grpDashboardHazirlik.Margin = new Padding(4, 0, 0, 0);
@@ -737,7 +757,7 @@ namespace AfetKoordinasyon
             this.grpDashboardHazirlik.Size = new Size(346, 322);
             this.grpDashboardHazirlik.TabIndex = 1;
             this.grpDashboardHazirlik.TabStop = false;
-            this.grpDashboardHazirlik.Text = "Operasyon Özeti (Hafta 13 Grafik Alanı)";
+            this.grpDashboardHazirlik.Text = "Gösterge Paneli ve Grafik Özeti (Hafta 13)";
 
             // 
             // lblDashboardBilgi
@@ -747,10 +767,27 @@ namespace AfetKoordinasyon
             this.lblDashboardBilgi.ForeColor = Tema.Ipucu;
             this.lblDashboardBilgi.Location = new Point(10, 26);
             this.lblDashboardBilgi.Name = "lblDashboardBilgi";
-            this.lblDashboardBilgi.Size = new Size(326, 286);
+            this.lblDashboardBilgi.Size = new Size(326, 248);
             this.lblDashboardBilgi.TabIndex = 0;
             this.lblDashboardBilgi.Text = "Operasyon özet verileri yükleniyor...";
             this.lblDashboardBilgi.TextAlign = ContentAlignment.TopLeft;
+
+            // 
+            // btnPanelAc
+            // 
+            this.btnPanelAc.BackColor = Tema.AnaRenk;
+            this.btnPanelAc.Dock = DockStyle.Bottom;
+            this.btnPanelAc.FlatStyle = FlatStyle.Flat;
+            this.btnPanelAc.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point);
+            this.btnPanelAc.ForeColor = Color.White;
+            this.btnPanelAc.Location = new Point(10, 274);
+            this.btnPanelAc.Name = "btnPanelAc";
+            this.btnPanelAc.Size = new Size(326, 38);
+            this.btnPanelAc.TabIndex = 1;
+            this.btnPanelAc.Text = "Gösterge Panelini Aç (KPI && Grafikler)...";
+            this.toolTip1.SetToolTip(this.btnPanelAc, "4 KPI kartı ve 4 canlı grafikten oluşan Hafta 13 Gösterge Panelini açar (Ctrl+G).");
+            this.btnPanelAc.UseVisualStyleBackColor = false;
+            this.btnPanelAc.Click += new EventHandler(this.btnPanelAc_Click);
 
             // 
             // pnlIcerik
@@ -865,12 +902,14 @@ namespace AfetKoordinasyon
         private Button btnKaynaklar;
         private Button btnGorevlendirmeler;
         private Button btnHizliSevk;
+        private Button btnGostergePaneli;
 
         private TableLayoutPanel tlpAltBolum;
         private GroupBox grpSonOlaylar;
         private DataGridView dgvSonOlaylar;
         private GroupBox grpDashboardHazirlik;
         private Label lblDashboardBilgi;
+        private Button btnPanelAc;
 
         private ToolTip toolTip1;
     }
